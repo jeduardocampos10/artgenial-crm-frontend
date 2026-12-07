@@ -517,9 +517,9 @@ export const useChannelSubmission = (form?: FormData) => {
             };
 
             payload = {
-              name: getStr(form, 'name') || 'ArtGenial WhatsApp',
+              name: getStr(form, 'name') || 'Acelera Genial WhatsApp',
               display_name:
-                getStr(form, 'display_name') || getStr(form, 'name') || 'ArtGenial WhatsApp',
+                getStr(form, 'display_name') || getStr(form, 'name') || 'Acelera Genial WhatsApp',
               channel: {
                 type: 'whatsapp',
                 phone_number: getStr(form, 'phone_number'),
@@ -595,9 +595,9 @@ export const useChannelSubmission = (form?: FormData) => {
             }
 
             payload = {
-              name: getStr(form, 'name') || 'ArtGenial WhatsApp Go',
+              name: getStr(form, 'name') || 'Acelera Genial WhatsApp Go',
               display_name:
-                getStr(form, 'display_name') || getStr(form, 'name') || 'ArtGenial WhatsApp Go',
+                getStr(form, 'display_name') || getStr(form, 'name') || 'Acelera Genial WhatsApp Go',
               channel: {
                 type: 'whatsapp',
                 phone_number: getStr(form, 'phone_number'),

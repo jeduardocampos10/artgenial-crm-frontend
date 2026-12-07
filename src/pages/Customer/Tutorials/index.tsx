@@ -14,7 +14,7 @@ const Tutorials = () => {
       </div>
       <div className="flex-1 px-6 pb-6">
         <div className="rounded-lg border border-border p-6 space-y-4">
-          <h2 className="text-xl font-semibold">ArtGenial CRM</h2>
+          <h2 className="text-xl font-semibold">Acelera Genial CRM</h2>
           <p className="text-muted-foreground">{t('gettingStarted')}</p>
           <Link to="/channels/new" className="inline-flex text-primary underline">{t('connectChannel')}</Link>
         </div>
